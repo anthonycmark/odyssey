@@ -1,6 +1,5 @@
 {
   "current_dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
@@ -25,8 +24,8 @@
   ],
   "health_error": "",
   "initialized": true,
-  "last_attempt_at": "2026-12-09T20:32:34.875565-08:00",
-  "last_success_at": "2026-12-09T20:32:34.875565-08:00",
+  "last_attempt_at": "2026-12-10T12:08:46.538807-08:00",
+  "last_success_at": "2026-12-10T12:08:46.538807-08:00",
   "pending_dates": [],
   "source": "fandango",
   "version": 7
